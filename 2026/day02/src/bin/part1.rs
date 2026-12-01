@@ -1,5 +1,5 @@
 fn main() {
-    let input: String = common::AocInput::fetch(2026, 1).unwrap().into();
+    let input: String = common::AocInput::fetch(2026, 2).unwrap().into();
     println!("Output: {}", process(&input));
 }
 

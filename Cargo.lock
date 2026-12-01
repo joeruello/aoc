@@ -270,6 +270,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "day03-26"
+version = "0.1.0"
+dependencies = [
+ "common",
+]
+
+[[package]]
 name = "day04-15"
 version = "0.1.0"
 dependencies = [
@@ -294,6 +301,13 @@ dependencies = [
 
 [[package]]
 name = "day04-25"
+version = "0.1.0"
+dependencies = [
+ "common",
+]
+
+[[package]]
+name = "day04-26"
 version = "0.1.0"
 dependencies = [
  "common",
@@ -332,6 +346,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "day05-26"
+version = "0.1.0"
+dependencies = [
+ "common",
+]
+
+[[package]]
 name = "day06-15"
 version = "0.1.0"
 dependencies = [
@@ -363,6 +384,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "day06-26"
+version = "0.1.0"
+dependencies = [
+ "common",
+]
+
+[[package]]
 name = "day07-15"
 version = "0.1.0"
 dependencies = [
@@ -387,6 +415,13 @@ dependencies = [
 
 [[package]]
 name = "day07-25"
+version = "0.1.0"
+dependencies = [
+ "common",
+]
+
+[[package]]
+name = "day07-26"
 version = "0.1.0"
 dependencies = [
  "common",
@@ -425,6 +460,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "day08-26"
+version = "0.1.0"
+dependencies = [
+ "common",
+]
+
+[[package]]
 name = "day09-23"
 version = "0.1.0"
 dependencies = [
@@ -449,6 +491,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "day09-26"
+version = "0.1.0"
+dependencies = [
+ "common",
+]
+
+[[package]]
 name = "day10-23"
 version = "0.1.0"
 dependencies = [
@@ -467,6 +516,13 @@ dependencies = [
 
 [[package]]
 name = "day10-25"
+version = "0.1.0"
+dependencies = [
+ "common",
+]
+
+[[package]]
+name = "day10-26"
 version = "0.1.0"
 dependencies = [
  "common",
@@ -496,6 +552,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "day11-26"
+version = "0.1.0"
+dependencies = [
+ "common",
+]
+
+[[package]]
 name = "day12-23"
 version = "0.1.0"
 dependencies = [
@@ -512,6 +575,13 @@ dependencies = [
 
 [[package]]
 name = "day12-25"
+version = "0.1.0"
+dependencies = [
+ "common",
+]
+
+[[package]]
+name = "day12-26"
 version = "0.1.0"
 dependencies = [
  "common",
