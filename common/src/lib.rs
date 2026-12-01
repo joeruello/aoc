@@ -2,7 +2,6 @@ pub use itertools::Itertools;
 use reqwest::blocking::Client;
 use std::io::prelude::*;
 use std::path::Path;
-use std::usize;
 use std::{env, fs, fs::File};
 pub use toodee::{TooDee, TooDeeOps};
 pub use {anyhow::ensure, anyhow::Context, anyhow::Result};

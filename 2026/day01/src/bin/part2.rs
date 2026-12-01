@@ -8,12 +8,14 @@ fn main() {
 }
 
 fn process(input: &str) -> i32 {
-    let mut freq: HashMap<i32, usize> = HashMap::new();
-    input.lines().for_each(|l| {
-        let n = l.parse::<i32>().unwrap();
-        freq.entry(n).and_modify(|n| *n += 1).or_insert(1);
-    });
-    freq.into_iter()
+    input
+        .lines()
+        .fold(HashMap::new(), |mut freq, line| {
+            let n = line.parse::<i32>().unwrap();
+            freq.entry(n).and_modify(|n| *n += 1).or_insert(1);
+            freq
+        })
+        .into_iter()
         .sorted_by(|a, b| Ord::cmp(&a.1, &b.1))
         .take(3)
         .map(|(k, _)| k)
