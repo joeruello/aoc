@@ -122,6 +122,11 @@ pub trait DirectionOps<T> {
     fn find_by<P>(&self, predicate: P) -> Option<(usize, usize)>
     where
         P: FnMut(&T) -> bool;
+
+    fn filter_by<P>(&self, predicate: P) -> impl Iterator<Item = (usize, usize)>
+    where
+        P: FnMut(&T) -> bool;
+
     fn neighbours(&self, point: (usize, usize)) -> impl Iterator<Item = (usize, usize)>;
 }
 
@@ -158,6 +163,17 @@ where
         (0..width)
             .cartesian_product(0..height)
             .find(|&p| predicate(&self[p]))
+    }
+
+    fn filter_by<P>(&self, mut predicate: P) -> impl Iterator<Item = (usize, usize)>
+    where
+        P: FnMut(&T) -> bool,
+    {
+        let (width, height) = self.size();
+
+        (0..width)
+            .cartesian_product(0..height)
+            .filter(move |&p| predicate(&self[p]))
     }
 
     fn neighbours(&self, (x, y): (usize, usize)) -> impl Iterator<Item = (usize, usize)> {
